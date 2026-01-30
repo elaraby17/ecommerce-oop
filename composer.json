@@ -1,0 +1,17 @@
+{
+    "name": "ecommerce-oop/ecommerce-oop",
+    "type": "mit",
+    "license": "mit",
+    "autoload": {
+        "psr-4": {
+            "EcommerceOop\\EcommerceOop\\": "App/"
+        }
+    },
+    "authors": [
+        {
+            "name": "elaraby"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
