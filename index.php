@@ -1,32 +1,17 @@
 <?php
 require_once __DIR__ . '/vendor/autoload.php';
 require_once __DIR__ . '/config.php';
+
 use EcommerceOop\EcommerceOop\Database;
 
 $db = Database::getInstance($config)->getConnection();
 
 require_once __DIR__ . '/views/layout/header.php';
 require_once __DIR__ . '/views/layout/nav.php';
-$page = $_GET['page'] ?? 'home';
 
-$pageTitle = match ($page) {
-    'home' => 'Home',
-    'login' => 'Login',
-    'register' => 'Register',
-    'forget-password' => 'Forget Password',
-    'product' => 'Product Details',
-    'about' => 'About Us',
-    'contact' => 'Contact Us',
-    'privacy-policy' => 'Privacy Policy',
-    'faq' => 'FAQ',
-    '404' => 'Page Not Found',
-    'cart' => 'Shopping Cart',
-    'tracking' => 'Order Tracking',
-    'checkout' => 'Checkout',
-    'blog' => 'Blog',
-    'blog-details' => 'Blog Details',
-    default => 'EcommerceOop',
-};
+
+
+$page = $_GET['page'] ?? 'home';
 
 switch ($page) {
     case 'home':
@@ -78,4 +63,6 @@ switch ($page) {
         require_once __DIR__ . '/views/home.php';
         break;
 }
+
+
 require_once __DIR__ . '/views/layout/footer.php';
